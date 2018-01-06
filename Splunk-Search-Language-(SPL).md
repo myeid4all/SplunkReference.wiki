@@ -27,6 +27,25 @@ Ex: index=main
 **Search Limitations**
 >`Search Command | Command/Function | Command/Function`
 
-**Field Commands** 
+**Field Commands / Extraction** 
 > `fields` to include or exclude fields - Based on it, side bar and search field will be displayed
-> * Ex: `fields - host source`
+
+Example: `fields - host source`
+
+````
+index="index_testuploadlog" (sourcetype="testuploadlog") 
+| fields host source _raw
+````
+
+**Table Command** - Displays results in tabled format 
+````
+index="index_testuploadlog" (sourcetype="testuploadlog") 
+| fields - host source | table date_year date_month date_hour
+````
+
+**Rename** - Rename result fields 
+> `rename as newname`
+````
+index="index_testuploadlog" (sourcetype="testuploadlog") 
+| fields - host source | table date_year date_month date_hour | rename date_year as "Year"
+````
