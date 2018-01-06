@@ -18,6 +18,6 @@ Search Results can be saved using `Save As` as Reports, Events, Dashboard
 >* Exact Phrase - Place within Quotes. Ex: `"Error Event"`
 >* Escape Characters - Use backslash \. Ex: `Error \"Channel\"`
 
-
+**Transforming Commands** - Search that translates data or events to Statistics or Visualization which transforms data to data table 
 
 
