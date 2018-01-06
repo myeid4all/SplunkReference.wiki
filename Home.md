@@ -8,12 +8,12 @@ Welcome to the SplunkReference wiki!
 > * Report and Analyze - Dashboard
 
 **Splunk Components**
-> Indexers
-> Search Head
-> Forwarder
+> * Indexers - Machine Data to Events, Creates files and directories by age. 
+> * Search Head - Allows users to use Splunk Seach language to search indexed data. Search Heads distribute to Indexers to search index and consolidates data before returning data. Also supports data
+> * Forwarder - Consume data and send data to indexers. Reside on Remote Server
 
 **Roles**
-> * Admin
+> * Admin - Add data to indexer
 > * Power
 > * User
 
