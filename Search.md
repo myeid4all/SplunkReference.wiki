@@ -16,7 +16,7 @@ Search Results can be saved using `Save As` as Reports, Events, Dashboard
 > * Boolean Order - 1.NOT, 2.OR, 3.AND. Use () to control of order. 
 `Ex: Error NOT (Success or Pass) - OR will be evaluated first and then NOT`
 >* Exact Phrase - Place within Quotes. Ex: `"Error Event"`
->* Escape Characters - Use backslash \
+>* Escape Characters - Use backslash \. Ex: `Error \"Channel\"`
 
 
 
