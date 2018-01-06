@@ -6,7 +6,7 @@
 **Search Type**
 > * Fast Mode - Field Discovery is disabled
 > * Verbose - Returns much field and events 
-> * Default Smart - Toggles based on Search 
+> * Smart (Default) - Toggles based on Search 
 
 Search Results can be saved using `Save As` as Reports, Events, Dashboard
 
