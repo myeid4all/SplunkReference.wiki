@@ -20,4 +20,11 @@ Search Results can be saved using `Save As` as Reports, Events, Dashboard
 
 **Transforming Commands** - Search that translates data or events to Statistics or Visualization which transforms data to data table 
 
+**Time Abbreviations** - Ex: `-30s`
+> * s - Seconds, m - minutes, h - hour, w - week, mon - month, y - year
+> * @ - Round down to nearest unit. Ex: -30m@h. If current time is 9.40, events from 9 will be returned
+
+Example: 
+* `sourcetype=access earliest=-2h latest=-1h`
+* `sourcetype=access earliest=01/10/2018:12:00:00
 
