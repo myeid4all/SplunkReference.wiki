@@ -49,3 +49,20 @@ index="index_testuploadlog" (sourcetype="testuploadlog")
 index="index_testuploadlog" (sourcetype="testuploadlog") 
 | fields - host source | table date_year date_month date_hour | rename date_year as "Year"
 ````
+
+**Dedup Command** - Removes events with duplicate values
+````
+index="index_testuploadlog" (sourcetype="testuploadlog") 
+| fields - host source | dedup date_year | table date_year date_month date_hour 
+````
+**Sort & Limit Command** - Sort events (Default) in Ascending Order
+> \+ Ascending Order, - Descending Order
+````
+sort - (Space) - Applies to all fields Ex: sort - product price
+sort - (NoSpace) - Applies to immediate field Ex: sort -product price
+````
+
+````
+index="index_testuploadlog" (sourcetype="testuploadlog") 
+| fields - host source | sort - date_minute limit=10
+````
