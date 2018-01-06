@@ -26,5 +26,5 @@ Search Results can be saved using `Save As` as Reports, Events, Dashboard
 
 Example: 
 * `sourcetype=access earliest=-2h latest=-1h`
-* `sourcetype=access earliest=01/10/2018:12:00:00
+* `sourcetype=access earliest=01/10/2018:12:00:00`
 
