@@ -27,3 +27,6 @@ Ex: index=main
 **Search Limitations**
 >`Search Command | Command/Function | Command/Function`
 
+**Field Commands** 
+> `fields` to include or exclude fields - Based on it, side bar and search field will be displayed
+> * Ex: `fields - host source`
