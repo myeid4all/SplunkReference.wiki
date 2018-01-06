@@ -28,3 +28,5 @@ Example:
 * `sourcetype=access earliest=-2h latest=-1h`
 * `sourcetype=access earliest=01/10/2018:12:00:00`
 
+**Pipls** - | 
+>Use to pass current result to next 
