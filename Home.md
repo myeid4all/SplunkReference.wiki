@@ -17,3 +17,7 @@ Welcome to the SplunkReference wiki!
 > * Power
 > * User
 
+**Getting Data In**
+> * Upload - For Local File and Indexed Once
+> * Monitor - Real Time Indexer located in Splunk Enterprise environment
+> * Forwarders - Receive data from external or remote system
